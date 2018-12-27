@@ -2,7 +2,7 @@
 
 We need to activate two modules in the Linux kernel to communicate with the probe.
 
-![Capture_d_écran_2018-06-30_à_15.27.08](/uploads/f3a7d6c52dcdde5d34a3a42dcbe1e79b/Capture_d_écran_2018-06-30_à_15.27.08.png)
+![Capture_d_écran_2018-06-30_à_15.27.08](https://github.com/OceanShare/OceanShare-Module/blob/master/ressources/Capture_d_écran_2018-06-30_à_15.27.08.png)
 
 Add this to the /etc/modules file :
 ```
